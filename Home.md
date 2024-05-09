@@ -1,12 +1,67 @@
 Welcome to the HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE wiki!
 
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/03c2904f-147f-4b5d-8c52-d64e1634282c)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/807147d2-ae27-4f9c-89a6-1ea7bb3fa0ca)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/76da1f5b-85a0-43a9-b8bc-64bb2cfa777d)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/aaa312cb-42c8-46d5-a991-42dfd73fee62)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/95879a21-bb15-456f-b86a-bf66bf3f16f9)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/f94096d7-758e-48b4-9395-d7274decb05a)
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/7df1eab4-e29c-46d3-a034-fa8671626fde)
+To develop innovative technology to analyses the various levels of mines while also ensuring the tracking of raw minerals from mines to endpoints. 
+
+➢ A smart system that monitors the transport and movements of various types of minerals from mines 
+     to endpoints. 
+
+➢ Prevention of leakage of iron ore while transporting .
+
+➢ To classify the iron ore types with manpower using laboratory testing  is low accuracy.
+
+➢ The misclassification of types of iron ore with other mineral types. 
+
+
+To develop innovative technology to analyses the various levels of mines while also ensuring the tracking of raw minerals from mines to endpoints. 
+
+➢ A smart system that monitors the transport and movements of various types of minerals from mines 
+     to endpoints. 
+
+➢ Prevention of leakage of iron ore while transporting .
+
+➢ To classify the iron ore types with manpower using laboratory testing  is low accuracy.
+
+➢ The misclassification of types of iron ore with other mineral types. 
+![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/f130e241-5f82-4919-a747-52a1973dcf1d)
+
+
+
+➢ One of the most popular and widely used variants of the R-CNN family is the faster R-CNN.
+➢ A specific search algorithm based on CPU calculations is used to suggest areas and takes seconds (or 
+     seconds) per image. 
+➢ RPN (Region Proposal Network), which creates region proposals and reduces the per-frame generation time 
+     from seconds to milliseconds, is used in faster R-CNNs .
+
+
+➢ A new technique called YOLO (You Only Look Once) makes it possible for a picture to anticipate 
+     items and their locations after only one look. 
+➢ For instant object identification, neural networks are used. To instantly complete the target 
+![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/f130e241-5f82-4919-a747-52a1973dcf1d)
+
+     detection regression and predict the position of the bounding box and the class of the candidate 
+     box, the entire framework needs only to use a reasonably basic CNN structure. 
+➢ To predict the bounding boxes and determine the class probability to label the boxes, YOLO 
+     focuses on the whole image. To achieve its goals, it predicts a finite number of bounding boxes.
+➢ It achieves twice the overall average accuracy  of previous object classifiers and can 
+     classify objects at up to 155 FPS (fps) in real time. 
+
+➢ A new technique called YOLO (You Only Look Once) makes it possible for a picture to anticipate 
+     items and their locations after only one look. A
+➢ For instant object identification, neural networks are used. To instantly complete the target 
+     detection regression and predict the position of the bounding box and the class of the candidate 
+     box, the entire framework needs only to use a reasonably basic CNN structure. 
+➢ To predict the bounding boxes and determine the class probability to label the boxes, YOLO 
+     focuses on the whole image. To achieve its goals, it predicts a finite number of bounding boxes.
+➢ It achieves twice the overall average accuracy  of previous object classifiers and can 
+     classify objects at up to 155 FPS (fps) in real time. 
+
+![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/462c2a76-23b2-4d41-b66a-4feea2cf92ff)
+
+![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/402e2160-afff-4238-b1d4-119458870d68)
+
+
+
+
 
 
 
