@@ -61,6 +61,12 @@ To develop innovative technology to analyses the various levels of mines while a
 
 
 
+ENTIRE DEMONSTRATION IN SINGLE VIDEO 👍 
+
+https://www.linkedin.com/posts/vijay-kumar-k-s-7376211vj308_video-iot-ugcPost-7040730134907166720-X38r?utm_source=share&utm_medium=member_desktop
+
+
+
 
 
 
