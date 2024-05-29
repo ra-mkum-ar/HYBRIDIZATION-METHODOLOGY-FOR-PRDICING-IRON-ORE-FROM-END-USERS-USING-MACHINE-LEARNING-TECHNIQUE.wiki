@@ -1,65 +1,43 @@
-Welcome to the HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE wiki!
 
-To develop innovative technology to analyses the various levels of mines while also ensuring the tracking of raw minerals from mines to endpoints. 
+Welcome to the HYBRIDIZATION-METHODOLOGY-FOR-PREDICTING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE wiki! 🏞️🔍🤖
 
-➢ A smart system that monitors the transport and movements of various types of minerals from mines 
-     to endpoints. 
+Project Overview :
 
-➢ Prevention of leakage of iron ore while transporting .
+Our goal is to develop innovative technology to analyze various levels of mines and ensure the tracking of raw minerals from mines to endpoints. This smart system will monitor the transport and movements of different types of minerals, focusing on preventing iron ore leakage during transportation.
 
-➢ To classify the iron ore types with manpower using laboratory testing  is low accuracy.
+Key Features :
 
-➢ The misclassification of types of iron ore with other mineral types. 
+1. Smart Monitoring System: Tracks the transport and movements of various minerals from mines to endpoints. 🚚🔄
+2. Leakage Prevention: Ensures that iron ore is not lost during transportation. 🚫🌾
+3. Improved Classification: Enhances accuracy in classifying iron ore types, reducing reliance on low-accuracy laboratory testing and preventing 
+   misclassification with other minerals. 🧪✅
+4. Machine Learning Techniques
+5. To achieve these objectives, we employ advanced machine learning techniques for object detection and classification:
 
+Faster R-CNN :
 
-To develop innovative technology to analyses the various levels of mines while also ensuring the tracking of raw minerals from mines to endpoints. 
+1. Region Proposal Network (RPN): Creates region proposals and significantly reduces per-frame generation time from seconds to milliseconds. ⏱️💡
+2. Efficient Search Algorithm: Utilizes CPU calculations to suggest areas for analysis, making the process faster and more efficient. 🖥️🔄
 
-➢ A smart system that monitors the transport and movements of various types of minerals from mines 
-     to endpoints. 
+YOLO (You Only Look Once) :
 
-➢ Prevention of leakage of iron ore while transporting .
+1. Instant Object Identification: Uses neural networks to detect objects and predict their locations in a single glance. 📸⚡
+2. Bounding Box Prediction: Focuses on the entire image to predict bounding boxes and determine class probabilities, achieving high accuracy and speed 
+   (up to 155 FPS). 🎯📦
 
-➢ To classify the iron ore types with manpower using laboratory testing  is low accuracy.
+1. Improved Accuracy: Achieves twice the overall average accuracy of previous object classifiers. 📊🔝
+2. Benefits
+   1.Enhanced Tracking: Ensures precise tracking of minerals from mines to endpoints, improving efficiency and reducing losses. 🛤️🌐
+   2.Accurate Classification: Utilizes advanced techniques to accurately classify iron ore types, minimizing errors and improving quality control. 🧠🏷️
+   3.Real-Time Analysis: Offers real-time object detection and classification, ensuring prompt and accurate monitoring. 🕒🔍
 
-➢ The misclassification of types of iron ore with other mineral types. 
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/f130e241-5f82-4919-a747-52a1973dcf1d)
+                                                Thank you for visiting our wiki! 🌟🔧📈
 
-
-
-➢ One of the most popular and widely used variants of the R-CNN family is the faster R-CNN.
-➢ A specific search algorithm based on CPU calculations is used to suggest areas and takes seconds (or 
-     seconds) per image. 
-➢ RPN (Region Proposal Network), which creates region proposals and reduces the per-frame generation time 
-     from seconds to milliseconds, is used in faster R-CNNs .
-
-
-➢ A new technique called YOLO (You Only Look Once) makes it possible for a picture to anticipate 
-     items and their locations after only one look. 
-➢ For instant object identification, neural networks are used. To instantly complete the target 
-![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/f130e241-5f82-4919-a747-52a1973dcf1d)
-
-     detection regression and predict the position of the bounding box and the class of the candidate 
-     box, the entire framework needs only to use a reasonably basic CNN structure. 
-➢ To predict the bounding boxes and determine the class probability to label the boxes, YOLO 
-     focuses on the whole image. To achieve its goals, it predicts a finite number of bounding boxes.
-➢ It achieves twice the overall average accuracy  of previous object classifiers and can 
-     classify objects at up to 155 FPS (fps) in real time. 
-
-➢ A new technique called YOLO (You Only Look Once) makes it possible for a picture to anticipate 
-     items and their locations after only one look. A
-➢ For instant object identification, neural networks are used. To instantly complete the target 
-     detection regression and predict the position of the bounding box and the class of the candidate 
-     box, the entire framework needs only to use a reasonably basic CNN structure. 
-➢ To predict the bounding boxes and determine the class probability to label the boxes, YOLO 
-     focuses on the whole image. To achieve its goals, it predicts a finite number of bounding boxes.
-➢ It achieves twice the overall average accuracy  of previous object classifiers and can 
-     classify objects at up to 155 FPS (fps) in real time. 
+Feel free to explore more about our innovative technology and how it can revolutionize the mining industry!
 
 ![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/462c2a76-23b2-4d41-b66a-4feea2cf92ff)
 
 ![image](https://github.com/ra-mkum-ar/HYBRIDIZATION-METHODOLOGY-FOR-PRDICING-IRON-ORE-FROM-END-USERS-USING-MACHINE-LEARNING-TECHNIQUE/assets/103347695/402e2160-afff-4238-b1d4-119458870d68)
-
-
 
 ENTIRE DEMONSTRATION IN SINGLE VIDEO 👍 
 
